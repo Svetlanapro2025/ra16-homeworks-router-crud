@@ -1,0 +1,38 @@
+.post-container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.post-list__header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+.post-list__create {
+    padding: 8px 14px;
+    border-radius: 3px;
+    background-color: #4267a9;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.post-list__create:hover {
+    background-color: #365899;
+}
+
+.post-list__items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.post-list__items .post {
+    cursor: pointer;
+}

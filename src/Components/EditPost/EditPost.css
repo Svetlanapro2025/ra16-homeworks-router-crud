@@ -1,0 +1,18 @@
+.edit-post {
+    position: relative;
+}
+
+.edit-post__close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    font-size: 24px;
+    color: #666;
+    cursor: pointer;
+}
+
+.edit-post__close:hover {
+    color: #000;
+}
