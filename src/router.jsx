@@ -22,7 +22,10 @@ export const router = createBrowserRouter([
         path: '/posts/:id', 
         element: <PostView/>,
     },
-])
+], {
+    basename: import.meta.env.BASE_URL,
+}
+)
 
 
 
